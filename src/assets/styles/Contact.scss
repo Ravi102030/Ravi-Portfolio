@@ -1,0 +1,76 @@
+.contact_wrapper svg {
+  font-size: 1em;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.contact-form {
+  padding-top: 20px;
+
+  button {
+    float: right;
+    background-color: white;
+    color: #050f0b;
+  }
+
+  button:hover {
+    background-color: #5000ca;
+    color: white;
+  }
+
+  fieldset {
+    background-color: white;
+  }
+}
+
+label {
+  font-size: 1.2rem;
+  font-family: 'DomaineDispNar-Medium', sans-serif;
+}
+
+.form-flex {
+  display: flex;
+  gap: 15px;
+  padding-bottom: 15px;
+}
+
+.form-flex .MuiFormControl-root {
+  width: 100%;
+}
+
+form {
+  width: 100% !important;
+}
+
+.body-form {
+  width: 100% !important;
+  margin-bottom: 15px !important;
+}
+
+/* status message for form (success / error / info) */
+.form-status {
+  margin-top: 12px;
+  font-weight: 600;
+  display: block;
+}
+
+/* light / dark mode overrides are applied at the root (.main-container adds .dark-mode or .light-mode) */
+.dark-mode .form-status.success {
+  color: #ffffff; /* white text on dark */
+}
+.dark-mode .form-status.error {
+  color: #ffbaba; /* light red */
+}
+.dark-mode .form-status.info {
+  color: #e6e6e6;
+}
+
+.light-mode .form-status.success {
+  color: #0b3b0b; /* dark green-ish */
+}
+.light-mode .form-status.error {
+  color: #7a0000;
+}
+.light-mode .form-status.info {
+  color: #222;
+}
